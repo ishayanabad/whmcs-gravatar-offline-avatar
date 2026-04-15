@@ -1,0 +1,16 @@
+{
+    "schema": "1.0",
+    "type": "whmcs-addons",
+    "name": "gravatar",
+    "license": "proprietary",
+    "category": "utilities",
+    "description": {
+        "en": "Enable or disable the Gravatar service and set a default avatar for all users."
+    },
+    "authors": [
+        {
+            "name": "Shayan Abad",
+            "homepage": "https://shayanabad.ir"
+        }
+    ]
+}
